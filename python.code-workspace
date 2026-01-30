@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../OneDrive/Escritorio/Curso/python backend developer"
+		}
+	],
+	"settings": {
+		"powershell.cwd": "python backend developer"
+	}
+}
